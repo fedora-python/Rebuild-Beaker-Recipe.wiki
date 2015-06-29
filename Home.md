@@ -14,7 +14,8 @@ to rebuild all the packages from 2 against the Python 3.5 pre-release RPM from 1
     fedpkg srpm
     mock -r fedora-22-x86_64 ...src.rpm
 
-(Fully automating that step would be nice, then we can easily do this for every upstream release...)
+(Fully automating that step would be nice, then we can easily do this for every upstream release.
+ In meantime, we could partially automate it with the help of [rebase-helper](https://github.com/phracek/rebase-helper))
 
 ### Building the list of packages (from Matej):
 
